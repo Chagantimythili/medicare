@@ -1,0 +1,42 @@
+
+import { Link } from "react-router-dom";
+
+import "./Register.css"
+function Register() {
+  return(
+    <>
+    <div className="register-page">
+      <h1>Register page</h1>
+      <form>
+        <div>
+          Name: <input type="text" placeholder="enter ur name"/>
+        </div>
+        <br/>
+        <div>
+          Email: <input type="text" placeholder="Enter your email"/>
+        </div>
+        <br/>
+        <div>
+          Password: <input type="password" placeholder="enter ur password"/>
+        </div>
+        <br/>
+        <div>
+          PhoneNumber: <input type="phonen.o" placeholder="enter ur PhoneNumber"/>
+        </div>
+        <br/>
+        <button>Register</button>
+         <p>
+          Old user? <Link to="/login">Login here</Link>
+        </p>
+        <p>
+          Home-page? <Link to="/home">Home-bar</Link>
+        </p>
+
+      </form>
+    </div>
+     
+    </>
+
+  )
+}
+export default Register;

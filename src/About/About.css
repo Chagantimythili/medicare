@@ -1,0 +1,31 @@
+/* About.css */
+
+.about-container {
+  background-color: lightblue;
+  
+  background-size: cover;
+  background-position: center;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 800px;
+  margin: 20px auto;
+  text-align: center;
+  color: #333;
+}
+
+.about-container img {
+  width: 400px;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.about-container p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.tips ul {
+  padding-left: 20px;
+  text-align: left;
+}

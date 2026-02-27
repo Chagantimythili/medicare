@@ -1,0 +1,12 @@
+.nav{
+      background-color: lightblue;
+      padding: 15px;
+    
+
+    }
+nav ul {
+        list-style: none;
+        display: flex;         
+        gap: 200px;                  
+       
+    }
